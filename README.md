@@ -20,7 +20,7 @@
 ## Preview
 
 <p align="center">
-  <img src="Screenshots/homescreen.png" alt="Cine-Graph AI Home Screen" width="100%" />
+  <img src="Screenshots/Knowledge-Graph-response.png" alt="Cine-Graph AI Home Screen" width="100%" />
 </p>
 
 ---
