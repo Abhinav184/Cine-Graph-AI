@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# IMDb datasets
+data/*.tsv.gz
+data/tmdb_cache.json
