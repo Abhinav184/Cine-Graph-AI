@@ -1,0 +1,8 @@
+streamlit==1.69.0
+st-link-analysis==0.4.0
+neo4j==6.4.1
+httpx==0.29.0
+pydantic-settings==2.16.4
+python-dotenv>=1.2.2
+tenacity==9.0.0
+tqdm==4.67.1
